@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Register</h2>
+
+    <input id="username" placeholder="Username" />
+    <input id="firstname" placeholder="First Name" />
+    <input id="lastname" placeholder="Last Name" />
+    <input id="dob" type="date" />
+    <input id="age" type="number" placeholder="Age" />
+    <input id="email" placeholder="Email" />
+    <input id="phoneno" placeholder="Phone No" />
+    <select id="gender">
+      <option value="">Select Gender</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select>
+    <input id="address" placeholder="Address" />
+    <input id="password" type="password" placeholder="Password" />
+
+    <button onclick="register()">Register</button>
+    <p id="msg"></p>
+    <a href="/">Back to login</a>
+  </div>
+  <script src="/script.js"></script>
+</body>
+</html>
